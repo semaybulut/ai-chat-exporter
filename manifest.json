@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Chat Exporter",
+  "version": "1.0.0",
+  "description": "Export conversations from Claude, ChatGPT, and Gemini as Markdown files",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://claude.ai/*",
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://gemini.google.com/*"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Export Conversation"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
